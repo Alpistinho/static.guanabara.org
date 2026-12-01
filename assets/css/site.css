@@ -158,3 +158,16 @@
     grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
   }
 }
+
+/* Inline audio players (Músicas, Hino). */
+.ceg-audio {
+  display: inline-block;
+  width: min(100%, 16rem);
+  height: 2.25rem;
+  vertical-align: middle;
+}
+
+.ceg-audio:only-child {
+  display: block;
+  margin: 0.5rem auto;
+}
