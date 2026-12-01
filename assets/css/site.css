@@ -159,15 +159,12 @@
   }
 }
 
-/* Inline audio players (Músicas, Hino). */
+/* Inline audio players (Músicas, Hino). No height: forcing one clips the
+   native controls in Firefox. inline-block keeps the player on the same line as
+   the track name and following the paragraph's text-align. */
 .ceg-audio {
   display: inline-block;
-  width: min(100%, 16rem);
-  height: 2.25rem;
+  width: min(100%, 19rem);
+  margin: 0.25rem 0 0.25rem 0.5rem;
   vertical-align: middle;
-}
-
-.ceg-audio:only-child {
-  display: block;
-  margin: 0.5rem auto;
 }
