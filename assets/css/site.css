@@ -159,12 +159,15 @@
   }
 }
 
-/* Inline audio players (Músicas, Hino). No height: forcing one clips the
-   native controls in Firefox. inline-block keeps the player on the same line as
-   the track name and following the paragraph's text-align. */
+/* Audio players (Músicas, Hino): one block under the track name, everywhere.
+   No height — forcing one clips the native controls in Firefox. */
 .ceg-audio {
-  display: inline-block;
+  display: block;
   width: min(100%, 19rem);
-  margin: 0.25rem 0 0.25rem 0.5rem;
-  vertical-align: middle;
+  margin: 0.4rem 0 0.9rem;
+}
+
+/* The samba-enredo block is centred, so its player follows suit. */
+.has-text-align-center .ceg-audio {
+  margin-inline: auto;
 }
